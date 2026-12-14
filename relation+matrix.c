@@ -1,42 +1,37 @@
- #include <stdio.h>
+  #include<stdio.h>
 
 int main()
 {
-    int A[3], B[2];
+    int A[3]={1,2,3};
+    int B[2]={1,2};
     int M[3][2];
-    int i, j;
+    int i,j;
 
-    printf("Enter Set A (3 values): ");
-    scanf("%d %d %d", &A[0], &A[1], &A[2]);
+    printf("Relation R = ");
 
-    printf("Enter Set B (2 values): ");
-    scanf("%d %d", &B[0], &B[1]);
-
-    printf("\nRelation R:\n");
-
-    for(i = 0; i < 3; i++)
+    for(i=0;i<3;i++)
     {
-        for(j = 0; j < 2; j++)
+        for(j=0;j<2;j++)
         {
-            if(A[i] > B[j])
+            if(A[i]>B[j])
             {
-                printf("(%d, %d) ", A[i], B[j]);
-                M[i][j] = 1;
+                printf("(%d,%d) ",A[i],B[j]);
+                M[i][j]=1;
             }
             else
             {
-                M[i][j] = 0;
+                M[i][j]=0;
             }
         }
     }
 
-    printf("\n\nRelation Matrix:\n");
+    printf("\n\nMatrix Representation:\n");
 
-    for(i = 0; i < 3; i++)
+    for(i=0;i<3;i++)
     {
-        for(j = 0; j < 2; j++)
+        for(j=0;j<2;j++)
         {
-            printf("%d ", M[i][j]);
+            printf("%d ",M[i][j]);
         }
         printf("\n");
     }
